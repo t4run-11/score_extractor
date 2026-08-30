@@ -1,1 +1,0 @@
-# scoreboard_extractor
