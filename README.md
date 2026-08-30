@@ -1,2 +1,1 @@
 # scoreboard_extractor
-nan
