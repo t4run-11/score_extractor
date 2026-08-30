@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": 0.0,
+        "player": "TARUN",
+        "score": 33
+    },
+    {
+        "timestamp": 26.33,
+        "player": "JAGDIS",
+        "score": 40
+    },
+    {
+        "timestamp": 35.67,
+        "player": "JAGDISH",
+        "score": 25
+    },
+    {
+        "timestamp": 36.0,
+        "player": "VISHAL",
+        "score": 30
+    },
+    {
+        "timestamp": 44.67,
+        "player": "VISHAL",
+        "score": 3
+    },
+    {
+        "timestamp": 52.33,
+        "player": "VISHAL",
+        "score": 40
+    }
+]
